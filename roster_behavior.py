@@ -154,14 +154,8 @@ roster_features.to_csv("data/processed/RosterFeatures.csv", index=False)
 
 print(f"Processed {len(roster_features)} comeback team-matches")
 
-print(
-    "Average substitutions after concede:",
-    roster_features["total_subs_after_concede"].mean()
-)
+print("Average substitutions after concede:", roster_features["total_subs_after_concede"].mean())
 
-print(
-    "Average yellow cards:",
-    roster_features["total_yellow_cards"].mean()
-)
+print("Average yellow cards:", roster_features["total_yellow_cards"].mean())
 
 print("Saved data/processed/RosterFeatures.csv")

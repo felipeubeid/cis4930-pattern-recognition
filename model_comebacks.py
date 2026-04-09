@@ -477,7 +477,7 @@ with PdfPages(pdf_path) as pdf:
 # 12.7 Comeback Rate vs Conceded Minute ---------------------------------------------
 
     df_plot = df.copy()
-    # Bin minutes (0–10, 10–20, etc.)
+    # Bin minutes (0–10, 10–20, etc...)
     df_plot["minute_bin"] = pd.cut(
         df_plot["conceded_first_minute"],
         bins=range(0, 101, 10)

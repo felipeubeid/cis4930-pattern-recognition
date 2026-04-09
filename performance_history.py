@@ -228,14 +228,8 @@ performance_features.to_csv(
 
 print(f"Processed {len(performance_features)} comeback team-matches")
 
-print(
-    "Average Elo diff:",
-    performance_features["elo_diff"].mean()
-)
+print("Average Elo diff:", performance_features["elo_diff"].mean())
 
-print(
-    "Average points per game last 5:",
-    performance_features["points_per_game_last_5"].mean()
-)
+print("Average points per game last 5:", performance_features["points_per_game_last_5"].mean())
 
 print("Saved data/processed/PerformanceFeatures.csv")

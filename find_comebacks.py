@@ -206,17 +206,3 @@ print("Comeback rate by year:")
 print(
     comeback_situations.groupby("year")["is_comeback"].agg(["mean", "count"]).sort_values(by="year")
 )
-
-print(comeback_situations.isna().sum())
-
-
-print(
-    "Matches where goals missing in event data:",
-    len(
-        comeback_situations[
-            comeback_situations["team_goals"] > 0
-        ][
-            comeback_situations["team_first_goal_minute"].isna()
-        ]
-    )
-)
